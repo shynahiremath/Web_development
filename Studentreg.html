@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <body>
+        <h1>Student Registration Form</h1>
+        <p> Parul College of Engineering and Technology </p>
+
+        <form>
+            <label for="name">Student Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+
+            <label for="father_name">Father's Name:</label>
+            <input type="text" id="father_name" name="father_name" placeholder="Enter your father's name" required><br><br>
+
+            <label for="mother_name">Mother's Name:</label>
+            <input type="text" id="mother_name" name="mother_name" placeholder="Enter your mother's name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+
+            <label for="date_of_birth">Date of Birth:</label>
+            <input type="date" id="date_of_birth" name="date_of_birth" required><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Create your password" required><br><br>
+
+            <label for="personalweb">Personal Website Link:</label>
+            <input type="url" id="personalweb" name="personalweb" placeholder="Enter your Website link"><br><br>
+
+            <label for="photo">Upload Photo:</label>
+            <input type="file" id="photo" name="photo" accept="image/*" required><br><br>
+
+            <label>Gender:</label>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="other">Other</label>
+            <input type="radio" id="other" name="gender" value="other">
+
+            <h2>Hobbies</h2>
+            <input type="checkbox" id="hobby1" name="hobbies" value="reading">
+            <label for="hobby1">Reading</label>
+            <input type="checkbox" id="hobby2" name="hobbies" value="sports">
+            <label for="hobby2">Sports</label>
+            <input type="checkbox" id="hobby3" name="hobbies" value="music">
+            <label for="hobby3">Music</label>
+            <input type="checkbox" id="hobby4" name="hobbies" value="traveling">
+            <label for="hobby4">Traveling</label>
+
+            <h2>Select Course</h2>
+            <select id="course" name="course">
+                <option value="btech">BCA</option>
+                <option value="mtech">MCA</option>
+                <option value="mba">B.tech</option>
+                <option value="msc">B.Sc</option>
+            </select>
+            
+            <h2>Select Skills</h2>
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label><br>
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label><br>
+            <input type="checkbox" id="javascript" name="skills" value="JavaScript">
+            <label for="javascript">JavaScript</label><br>
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python">Python</label><br>
+            <input type="checkbox" id="java" name="skills" value="Java">
+            <label for="java">Java</label><br>
+            <input type="checkbox" id="SQL" name="skills" value="SQL">
+            <label for="SQL">SQL</label>
+
+            <h2>Address</h2>
+            <textarea id="address" name="address" rows="4" cols="50" placeholder="Enter your address" required></textarea><br><br>
+
+            <input type="submit" value="Submit">
+
+            <input type="reset" value="Clear">
+
+        </form>
+        <br><br>
+
+        <table id="fee" class="college" border="5" cellpadding="10">
+            <tr>
+                <td colspan="5" align="center">Student College Fees</td>
+            </tr>
+            <tr>
+                <th>Semester</th>
+                <th>Tution Fee</th>
+                <th>Exam Fee</th>
+                <th>Library Fee</th>
+                <th>Total Fee</th>
+            </tr>
+            <tr>
+                <td>Sem 1</td>
+                <td>50000</td>
+                <td>5000</td>
+                <td>2000</td>
+                <td>57000</td>
+            </tr>
+            <tr>
+                <td>Sem 2</td>
+                <td>60000</td>
+                <td>6000</td>
+                <td>2500</td>
+                <td>68500</td>
+            </tr>
+            <tr>
+                <td>Sem 3</td>
+                <td>70000</td>
+                <td>7000</td>
+                <td>3000</td>
+                <td>80000</td>
+            </tr>
+            <tr>
+                <td>Sem 4</td>
+                <td>40000</td>
+                <td>4000</td>
+                <td>1500</td>
+                <td>45500</td>
+            </tr>
+            <tr>
+                <td colspan="4">Grand Total</td>
+                <td>251000</td>
+            </tr>
+        </table>
+        <br>
+
+        <footer>
+            <p> Thank you for filling the application form.</p>
+        </footer>
+
+    </body>
+</head>
+
